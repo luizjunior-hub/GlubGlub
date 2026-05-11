@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GlubGlub Peixes Ornamentais - Aquários, peixes e acessórios em Ituverava.">
+    <title>GlubGlub | Peixes Ornamentais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://wa.me/5516981516077" class="whatsapp" target="_blank">💬</a>
+
+<header>
+    <div class="container nav">
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Logo GlubGlub">
+            <div class="brand-text">
+                <h1>Glub<span>Glub</span></h1>
+                <p>Peixes Ornamentais</p>
+            </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <h2>O universo ideal para seus peixes ornamentais</h2>
+        <p>Aquários, peixes raros e acessórios premium para transformar qualquer ambiente.</p>
+        <a href="#catalogo" class="btn">Ver Catálogo</a>
+    </div>
+</section>
+
+<section class="sobre" id="sobre">
+    <div class="container">
+        <h2>Sobre a GlubGlub</h2>
+        <p>Empresa localizada em Ituverava, especializada em peixes ornamentais, rações e acessórios. Oferecemos suporte completo ao cliente, desde a escolha até a manutenção do aquário.</p>
+    </div>
+</section>
+
+<section class="catalogo" id="catalogo">
+    <div class="container">
+        <h2>Catálogo</h2>
+
+        <div class="filtros">
+            <button class="ativo" data-filter="todos">Todos</button>
+            <button data-filter="doce">Água Doce</button>
+            <button data-filter="marinho">Marinho</button>
+            <button data-filter="coral">Coral</button>
+            <button data-filter="territorial">Territorial</button>
+            <button data-filter="cardume">Cardume</button>
+            <button data-filter="iniciante">Iniciante</button>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+            <!-- Os cards serão carregados via JavaScript -->
+        </div>
+    </div>
+</section>
+
+<section class="servicos" id="servicos">
+    <div class="container">
+        <h2>Nossos Serviços</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Montagem de Aquários</h3>
+                <p>Projetos personalizados para sua casa ou empresa.</p>
+            </div>
+            <div class="card">
+                <h3>Manutenção</h3>
+                <p>Limpeza, troca de água e controle da qualidade.</p>
+            </div>
+            <div class="card">
+                <h3>Consultoria</h3>
+                <p>Orientação completa para iniciantes e avançados.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="produtos" id="produtos">
+    <div class="container">
+        <h2>Produtos</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="images/aquario.jpg" alt="Aquário">
+                <h3>Aquários</h3>
+                <p>Diversos tamanhos e modelos.</p>
+            </div>
+            <div class="card">
+                <img src="images/racao.jpg" alt="Ração">
+                <h3>Rações</h3>
+                <p>Alimentação balanceada.</p>
+            </div>
+            <div class="card">
+                <img src="images/decoracao.jpg" alt="Decoração">
+                <h3>Decorações</h3>
+                <p>Itens para aquários personalizados.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="localizacao" id="localizacao">
+    <div class="container">
+        <h2>Onde Estamos</h2>
+        <div class="localizacao-content">
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps?q=Praça+Hélvio+Nunes+da+Silva,+119,+Ituverava&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="info-local">
+                <h3>GlubGlub Peixes Ornamentais</h3>
+                <p>📍 Praça Hélvio Nunes da Silva, nº 119</p>
+                <p>Centro - Ituverava/SP</p>
+                <p>📱 Atendimento via WhatsApp</p>
+                <a href="https://maps.app.goo.gl/E7h83wNmUC9q9bRe6" target="_blank" class="btn">Ver no Google Maps</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <div class="container">
+        <h2>Fale Conosco</h2>
+        <form id="formContato">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea rows="5" placeholder="Sua mensagem"></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+        <p>© 2026 GlubGlub - Todos os direitos reservados</p>
+        <div class="social">
+            <a href="https://www.instagram.com/glub.glub.peixes/">Instagram</a>
+        </div>
+    </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

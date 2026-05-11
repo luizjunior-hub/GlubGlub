@@ -1,0 +1,252 @@
+// data.js - Banco de dados completo de todos os peixes
+const peixesData = [
+    // ========== PEIXES MARINHOS ==========
+    { 
+        id: 1, nome: "Ocellaris Comum", nomeCientifico: "Amphiprion ocellaris", 
+        familia: "Pomacentridae", origem: "Oceano Pacífico", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "O famoso 'Nemo'! Peixe laranja com 3 listras brancas. Vive em simbiose com anêmonas.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante cardume", preco: "R$ 89,90" 
+    },
+    { 
+        id: 2, nome: "Ocellaris Caramel", nomeCientifico: "Amphiprion ocellaris var.", 
+        familia: "Pomacentridae", origem: "Cativeiro", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Variação dourada/caramelo do ocellaris. Mesmos cuidados do padrão.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 129,90" 
+    },
+    { 
+        id: 3, nome: "Ocellaris Black", nomeCientifico: "Amphiprion ocellaris black", 
+        familia: "Pomacentridae", origem: "Austrália", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Variação preta com listras brancas, originária de Darwin (Austrália).", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 149,90" 
+    },
+    { 
+        id: 4, nome: "Ocellaris Percula", nomeCientifico: "Amphiprion percula", 
+        familia: "Pomacentridae", origem: "Oceano Pacífico", tamanho: "7-10 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Listras pretas mais largas e laranja mais intenso que o ocellaris comum.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 99,90" 
+    },
+    { 
+        id: 5, nome: "Ocellaris Picasso", nomeCientifico: "Amphiprion ocellaris picasso", 
+        familia: "Pomacentridae", origem: "Cativeiro", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Listras brancas irregulares e assimétricas — cada exemplar é único!", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 199,90" 
+    },
+    { 
+        id: 6, nome: "Ocellaris Snowflake", nomeCientifico: "Amphiprion ocellaris snowflake", 
+        familia: "Pomacentridae", origem: "Cativeiro", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Listras brancas expandidas irregularmente — efeito 'floco de neve'.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 179,90" 
+    },
+    { 
+        id: 7, nome: "Ocellaris Snowflake Black", nomeCientifico: "Amphiprion ocellaris black ice", 
+        familia: "Pomacentridae", origem: "Cativeiro", tamanho: "8-11 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Corpo enegrecido com manchas brancas irregulares — Black Ice. Visual dramático e único.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Pode ser mantido com outros peixes pacíficos", 
+        image: "images/neon.jpg", categorias: "marinho iniciante", preco: "R$ 229,90" 
+    },
+    { 
+        id: 8, nome: "Fridmani", nomeCientifico: "Pseudochromis fridmani", 
+        familia: "Pseudochromidae", origem: "Mar Vermelho", tamanho: "7-9 cm", 
+        temperamento: "Semi-agressivo", alimentacao: "Carnívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Coloração lilás/violeta intensa. Ativo e corajoso. Seguro para recifes.", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Pode ser territorial com peixes menores", 
+        image: "images/neon.jpg", categorias: "marinho iniciante territorial", preco: "R$ 119,90" 
+    },
+    { 
+        id: 9, nome: "Neon Goby", nomeCientifico: "Elacatinus oceanops", 
+        familia: "Gobiidae", origem: "Caribe", tamanho: "4-5 cm", 
+        temperamento: "Pacífico", alimentacao: "Carnívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Listras azul néon. Peixe 'limpador' que remove parasitas de outros peixes.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Ótimo para aquário comunitário", 
+        image: "images/neon.jpg", categorias: "marinho iniciante cardume", preco: "R$ 79,90" 
+    },
+    { 
+        id: 10, nome: "Yellow Watchman Goby", nomeCientifico: "Cryptocentrus cinctus", 
+        familia: "Gobiidae", origem: "Oceano Pacífico", tamanho: "7-8 cm", 
+        temperamento: "Territorial", alimentacao: "Carnívoro", ph: "8.0-8.4", 
+        temperatura: "24-27°C", dureza: "8-12 dKH", 
+        descricao: "Corpo amarelo vibrante com pontos azuis néon. Forma simbiose com camarão pistola.", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Territorial mas pacífico com outros peixes", 
+        image: "images/neon.jpg", categorias: "marinho iniciante territorial", preco: "R$ 99,90" 
+    },
+
+    // ========== CORAIS ==========
+    { 
+        id: 11, nome: "Dunca", nomeCientifico: "Duncanopsammia axifuga", 
+        familia: "Dendrophylliidae", origem: "Austrália", tamanho: "10-15 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Pólipo carnudo com tentáculos longos em verde, azul ou roxo. Cresce rápido.", 
+        cuidado: "Fácil - bom para iniciantes em reef", compatibilidade: "Corais LPS, seguro", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 149,90" 
+    },
+    { 
+        id: 12, nome: "Leather Alface", nomeCientifico: "Sarcophyton sp.", 
+        familia: "Alcyoniidae", origem: "Indo-Pacífico", tamanho: "15-30 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Textura enrugada lembrando alface. Verde, bege ou dourado. Muito resistente.", 
+        cuidado: "Muito fácil - excelente para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 89,90" 
+    },
+    { 
+        id: 13, nome: "Leather Umbrela", nomeCientifico: "Sinularia sp.", 
+        familia: "Alcyoniidae", origem: "Indo-Pacífico", tamanho: "10-20 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Formato de cogumelo/guarda-chuva. Um dos corais moles mais fáceis do hobby.", 
+        cuidado: "Muito fácil - excelente para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 79,90" 
+    },
+    { 
+        id: 14, nome: "Kennia Tree", nomeCientifico: "Capnella sp.", 
+        familia: "Nephtheidae", origem: "Indo-Pacífico", tamanho: "10-20 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Forma de árvore ramificada. Cresce rápido e produz 'mudas' naturais!", 
+        cuidado: "Muito fácil - excelente para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 69,90" 
+    },
+    { 
+        id: 15, nome: "Clover", nomeCientifico: "Xenia sp.", 
+        familia: "Xeniidae", origem: "Indo-Pacífico", tamanho: "5-10 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Pólipo em formato de trevo com braços pulsantes. Espetáculo hipnótico!", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Pode crescer rápido", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 99,90" 
+    },
+    { 
+        id: 16, nome: "Trumpet Rosa", nomeCientifico: "Caulastrea furcata", 
+        familia: "Faviidae", origem: "Indo-Pacífico", tamanho: "5-10 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Pólipo grande e arredondado em tons de rosa. Fácil de manter e muito decorativo.", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 119,90" 
+    },
+    { 
+        id: 17, nome: "Trumpet Criptonita", nomeCientifico: "Caulastrea curvata", 
+        familia: "Faviidae", origem: "Indo-Pacífico", tamanho: "5-10 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Verde néon que fluoresce sob luz UV/azul. Espetacular com LED azul!", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 139,90" 
+    },
+    { 
+        id: 18, nome: "Mush", nomeCientifico: "Actinodiscus sp.", 
+        familia: "Discosomatidae", origem: "Indo-Pacífico", tamanho: "5-8 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Cogumelo achatado em dezenas de cores. Ideal para o primeiro recife.", 
+        cuidado: "Muito fácil - excelente para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 59,90" 
+    },
+    { 
+        id: 19, nome: "Blastomussa", nomeCientifico: "Blastomussa wellsi", 
+        familia: "incertae sedis", origem: "Oceano Pacífico", tamanho: "5-8 cm", 
+        temperamento: "Pacífico", alimentacao: "Fotossintético", ph: "8.0-8.4", 
+        temperatura: "24-26°C", dureza: "8-12 dKH", 
+        descricao: "Pólipo esférico carnudo em vermelho, verde, roxo ou bicolor. Muito tolerante.", 
+        cuidado: "Fácil - ótimo para iniciantes", compatibilidade: "Seguro para recifes", 
+        image: "images/aquario.jpg", categorias: "coral iniciante", preco: "R$ 129,90" 
+    },
+
+    // ========== PEIXES DE ÁGUA DOCE ==========
+    { 
+        id: 20, nome: "Acará Bandeira", nomeCientifico: "Pterophyllum scalare", 
+        familia: "Cichlidae", origem: "Bacia Amazônica", tamanho: "15-20 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "6.0-7.5", 
+        temperatura: "24-28°C", dureza: "5-12 dGH", 
+        descricao: "Ciclídeo amazônico de nadadeiras longas e elegantes. Um dos mais populares do Brasil.", 
+        cuidado: "Fácil - bom para iniciantes", compatibilidade: "Pacífico, evitar peixes muito pequenos", 
+        image: "images/betta.jpg", categorias: "doce iniciante", preco: "R$ 49,90" 
+    },
+    { 
+        id: 21, nome: "Acará Disco", nomeCientifico: "Symphysodon aequifasciatus", 
+        familia: "Cichlidae", origem: "Bacia Amazônica", tamanho: "15-20 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "6.0-6.5", 
+        temperatura: "27-30°C", dureza: "1-4 dGH", 
+        descricao: "O 'Rei do Aquário'. Corpo circular com padrões deslumbrantes. Para experientes.", 
+        cuidado: "Avançado - requer água de qualidade", compatibilidade: "Pacífico, manter em grupos", 
+        image: "images/betta.jpg", categorias: "doce", preco: "R$ 299,90" 
+    },
+    { 
+        id: 22, nome: "Betta", nomeCientifico: "Betta splendens", 
+        familia: "Osphronemidae", origem: "Sudeste Asiático", tamanho: "5-7 cm", 
+        temperamento: "Agressivo", alimentacao: "Carnívoro", ph: "6.5-7.5", 
+        temperatura: "24-30°C", dureza: "5-20 dGH", 
+        descricao: "Centenas de formas e cores. Machos extremamente agressivos entre si.", 
+        cuidado: "Fácil mas requer cuidados especiais", compatibilidade: "Manter sozinho ou com espécies pacíficas", 
+        image: "images/betta.jpg", categorias: "doce iniciante territorial", preco: "R$ 35,90" 
+    },
+    { 
+        id: 23, nome: "Barbo Ouro", nomeCientifico: "Barbodes semifasciolatus", 
+        familia: "Cyprinidae", origem: "China", tamanho: "7-10 cm", 
+        temperamento: "Ativo", alimentacao: "Onívoro", ph: "6.0-7.5", 
+        temperatura: "18-24°C", dureza: "5-15 dGH", 
+        descricao: "Coloração dourada vibrante. Ativo e resistente. Manter em grupos de 6+.", 
+        cuidado: "Fácil - ideal para iniciantes", compatibilidade: "Bom para comunidade", 
+        image: "images/kinguio.jpg", categorias: "doce iniciante cardume", preco: "R$ 12,90" 
+    },
+    { 
+        id: 24, nome: "Guppy", nomeCientifico: "Poecilia reticulata", 
+        familia: "Poeciliidae", origem: "América do Sul", tamanho: "3-5 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "6.8-7.8", 
+        temperatura: "22-28°C", dureza: "10-25 dGH", 
+        descricao: "Um dos mais populares do mundo! Centenas de linhagens. Vivíparo e prolífico.", 
+        cuidado: "Muito fácil - ótimo para iniciantes", compatibilidade: "Excelente para comunidade", 
+        image: "images/neon.jpg", categorias: "doce iniciante cardume", preco: "R$ 7,90" 
+    },
+    { 
+        id: 25, nome: "Plati", nomeCientifico: "Xiphophorus maculatus", 
+        familia: "Poeciliidae", origem: "América Central", tamanho: "4-6 cm", 
+        temperamento: "Pacífico", alimentacao: "Onívoro", ph: "6.8-8.0", 
+        temperatura: "22-26°C", dureza: "10-25 dGH", 
+        descricao: "Um dos mais recomendados para iniciantes. Existe em dezenas de cores. Vivíparo.", 
+        cuidado: "Muito fácil - ideal para iniciantes", compatibilidade: "Excelente para comunidade", 
+        image: "images/neon.jpg", categorias: "doce iniciante", preco: "R$ 9,90" 
+    },
+    { 
+        id: 26, nome: "Oscar", nomeCientifico: "Astronotus ocellatus", 
+        familia: "Cichlidae", origem: "Amazônia", tamanho: "30-35 cm", 
+        temperamento: "Agressivo", alimentacao: "Carnívoro", ph: "6.0-7.5", 
+        temperatura: "24-28°C", dureza: "5-15 dGH", 
+        descricao: "Ciclídeo grande com personalidade intensa — reconhece o dono! Pode viver 15+ anos.", 
+        cuidado: "Intermediário - requer aquário grande", compatibilidade: "Manter sozinho ou com peixes grandes", 
+        image: "images/betta.jpg", categorias: "doce territorial", preco: "R$ 89,90" 
+    }
+];
+
+// Função para buscar peixe por ID
+function buscarPeixePorId(id) {
+    return peixesData.find(peixe => peixe.id === parseInt(id));
+}
+
+// Função para buscar todos os peixes
+function buscarTodosPeixes() {
+    return peixesData;
+}
